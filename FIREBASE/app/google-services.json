@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1067028217304",
+    "project_id": "fir-73bac",
+    "storage_bucket": "fir-73bac.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1067028217304:android:48ef2d125ef58c9b7a86ad",
+        "android_client_info": {
+          "package_name": "com.drizzy.firebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCUvwRzcVbvzeptXYKfjm4ri5CAB-Gmpuc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

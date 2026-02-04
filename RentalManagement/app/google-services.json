@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "799560753904",
+    "project_id": "rental-management-82293",
+    "storage_bucket": "rental-management-82293.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:799560753904:android:9f262495ce0b5392ddd835",
+        "android_client_info": {
+          "package_name": "com.drizzy.rentalmanagement"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBreVe9i0pqTYhsfuY9IgHQLcpXbIeiGgs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
